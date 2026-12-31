@@ -2,7 +2,7 @@
 
 🔗 **Profile:** [nkaushal99 on LeetGPU](https://leetgpu.com/nkaushal99) | 🎯 **Challenges:** [LeetGPU Challenges](https://leetgpu.com/challenges)
 
-> **Progress Summary:** 3/152 problems solved (Easy 3/20 · Medium 0/95 · Hard 0/37), all in **CUDA** on NVIDIA Tesla T4. Systems software engineer practising GPU kernels — each solution folder also carries `notes.md` with the memory pattern, whether the kernel is memory- or compute-bound, and what to optimise next.
+> **Progress Summary:** 11/152 problems solved (Easy 11/20 · Medium 0/95 · Hard 0/37), all in **CUDA** on NVIDIA Tesla T4. Systems software engineer practising GPU kernels — each solution folder also carries `notes.md` with the memory pattern, whether the kernel is memory- or compute-bound, and what to optimise next.
 
 ---
 
@@ -13,7 +13,8 @@
 | :--- | :---: | ---: |
 | [Matrix Multiplication](cuda/Matrix%20Multiplication) | ✅ | 919.64 ms |
 | [Matrix Transpose](cuda/Matrix%20Transpose) | ✅ | 2.63 ms |
-| Matrix Addition | | |
+| [Matrix Addition](cuda/Matrix%20Addition) | ✅ | 0.80 ms |
+| [Matrix Copy](cuda/Matrix%20Copy) | ✅ | 0.59 ms |
 | General Matrix Multiplication (GEMM) | | |
 | Dot Product | | |
 | Sparse Matrix-Vector Multiplication | | |
@@ -24,7 +25,8 @@
 | Problems | CUDA | Best timing |
 | :--- | :---: | ---: |
 | [Vector Addition](cuda/Vector%20Addition) | ✅ | 1.18 ms |
-| Reverse Array | | |
+| [Reverse Array](cuda/Reverse%20Array) | ✅ | 0.97 ms |
+| [Rainbow Table](cuda/Rainbow%20Table) | ✅ | 0.23 ms |
 | Reduction | | |
 | Prefix Sum | | |
 | Histogramming | | |
@@ -35,7 +37,7 @@
 | Problems | CUDA | Best timing |
 | :--- | :---: | ---: |
 | Color Inversion | | |
-| 1D Convolution | | |
+| [1D Convolution](cuda/1D%20Convolution) | ✅ | 6.70 ms |
 | RGB to Grayscale | | |
 
 ### 🧠 Deep Learning & Neural Network Layers
@@ -46,6 +48,9 @@
 | Softmax | | |
 | RMS Normalization | | |
 | Softmax Attention | | |
+| [ReLU](cuda/ReLU) | ✅ | 1.79 ms |
+| [Leaky ReLU](cuda/Leaky%20ReLU) | ✅ | 2.32 ms |
+| [Sigmoid Linear Unit](cuda/Sigmoid%20Linear%20Unit) | ✅ | 0.05 ms |
 
 ---
 
