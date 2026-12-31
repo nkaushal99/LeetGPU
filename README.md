@@ -2,7 +2,7 @@
 
 🔗 **Profile:** [nkaushal99 on LeetGPU](https://leetgpu.com/nkaushal99) | 🎯 **Challenges:** [LeetGPU Challenges](https://leetgpu.com/challenges)
 
-> **Progress Summary:** 11/152 problems solved (Easy 11/20 · Medium 0/95 · Hard 0/37), all in **CUDA** on NVIDIA Tesla T4. Systems software engineer practising GPU kernels — each solution folder also carries `notes.md` with the memory pattern, whether the kernel is memory- or compute-bound, and what to optimise next.
+> **Progress Summary:** 12/152 problems solved (Easy 12/20 · Medium 0/95 · Hard 0/37), all in **CUDA** on NVIDIA Tesla T4. Systems software engineer practising GPU kernels — each solution folder also carries `notes.md` with the memory pattern, whether the kernel is memory- or compute-bound, and what to optimise next.
 
 ---
 
@@ -36,7 +36,7 @@
 
 | Problems | CUDA | Best timing |
 | :--- | :---: | ---: |
-| Color Inversion | | |
+| [Color Inversion](cuda/Color%20Inversion) | ✅ | 1.38 ms |
 | [1D Convolution](cuda/1D%20Convolution) | ✅ | 6.70 ms |
 | RGB to Grayscale | | |
 
